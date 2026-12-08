@@ -1,5 +1,5 @@
 # Ex02 Time Table
-## Date:
+## Date:8/12/2026
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -27,9 +27,116 @@ Add your course schedule using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-
+```
+<html>
+    <head>
+        <title>timetable</title>
+    </head>
+    <body>
+<centre>
+        <img src="logo.png" height="128" width="1000">
+        <table border="3" bgcolor="brown" cellpadding="7" cellspacing="4">
+        <h1>class time table -DHIYA.S(26019086)</h1>
+    <tr bgcolor="blue">
+        <th>day/time</th>
+        <th>Monday</th>
+        <th>Tuseday</th>
+        <th>Wednesday</th>
+        <th>Thursday</th>
+        <th>Friday</th>
+        <th>Saturday</th>
+    </tr>
+    <tr>
+        <td>8-10</td>
+        <td>Free slot</td>
+        <td>FOC</td>
+        <td>Free slot</td>
+        <td>Free slot</td>
+        <td>FOC</td>
+        <td>Python</td>
+    </tr>
+    <tr>
+        <td>10-12</td>
+        <td>BEEE</td>
+        <td>Calculus</td>
+        <td>Free slot</td>
+        <td>Free slot</td>
+        <td>Free slot</td>
+        <td>FWAD</td>
+    </tr>
+    <tr>
+        <td>12-1</td>
+        <td>Lunch break</td>
+        <td>Lunch break</td>
+        <td>Lunch break</td>
+        <td>Lunch break</td>
+        <td>Lunch break</td>
+        <td>Lunch break</td>
+    </tr>
+    <tr>
+        <td>1-3</td>
+        <td>Free slot</td>
+        <td>calculus</td>
+        <td>Free slot</td>
+        <td>CDS</td>
+        <td>FWAD</td>
+        <td>FWAD</td>
+    </tr>
+    <tr>
+        <td>3-5</td>
+        <td>Free slot</td>
+        <td>EDM</td>
+        <td>Python</td>
+        <td>Free slot</td>
+        <td>Python</td>
+        <td>EDM</td>
+    </tr>
+        </table>
+    <br>
+<table border="3" bgcolor="pink" cellspacing="10" cellpadding="10">
+    <tr>
+        <th>S.No</th>
+        <th>Subject code</th>
+        <th>Subject name</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>19A1414</td>
+        <td>Fundamentals of Web Application</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>19MA201</td>
+        <td>Calculus And Matrix Algebra</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>19AI301</td>
+        <td>Python Programming</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>19AI302</td>
+        <td>Engineering Design and Modelling</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>19CS547</td>
+        <td>Fundamental Of Cryptocurrency</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>19EE305</td>
+        <td>Basic Electrical Electronics and Measurement Engineering</td>
+    </tr>
+</table>
+        </centre>
+</body>
+</html>
+```
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot 2026-12-08 013107" src="https://github.com/user-attachments/assets/a0668c08-7970-4ea3-a53c-02bc1cbc504e" />
 
 
 ## RESULT
